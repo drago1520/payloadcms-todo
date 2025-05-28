@@ -1,5 +1,5 @@
-import PageTemplate, { generateMetadata } from './[slug]/page';
-
-export default PageTemplate;
-
-export { generateMetadata };
+export default function Page() {
+  return (
+    <div>test</div>
+  );
+}
