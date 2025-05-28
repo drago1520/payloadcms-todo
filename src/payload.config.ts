@@ -11,6 +11,7 @@ import { Users } from '@/payload/collections/Users';
 import { defaultLexical } from '@/payload/fields/defaultLexical';
 import { Footer } from '@/payload/globals/Footer/config';
 import { Header } from '@/payload/globals/Header/config';
+import { Todos } from './payload/collections/Todos';
 
 import { getServerSideURL } from '@/lib/utils/getURL';
 import { plugins } from './payload/plugins';
@@ -53,7 +54,7 @@ export default buildConfig({
     },
     idType: 'uuid',
   }),
-  collections: [Users, Media, Pages, Posts, Categories],
+  collections: [Users, Media, Pages, Posts, Categories, Todos],
   cors: [getServerSideURL()].filter(Boolean),
   globals: [Header, Footer],
   secret: process.env.PAYLOAD_SECRET,
